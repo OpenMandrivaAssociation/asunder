@@ -2,10 +2,10 @@ Summary:	GTK+-based audio CD ripper and encoder
 
 Name:		asunder
 Version:	3.0.2
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		Archiving/Cd burning
-URL:		https://littlesvr.ca/asunder/
+URL:		http://www.littlesvr.ca/asunder/
 Source0:	http://littlesvr.ca/asunder/releases/%{name}-%{version}.tar.bz2
 
 BuildRequires:	autoconf
